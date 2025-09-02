@@ -21,81 +21,81 @@ import {
 const Circular = () => {
   const icons = [
     {
-      icon: <SiTailwindcss className="text-4xl" />,
+      icon: <SiTailwindcss className="text-2xl md:text-4xl" />,
       color: "#38BDF8",
       bg: "#c4e6f5",
       border: "#89c5f5",
     },
     {
-      icon: <SiTypescript className="text-4xl" />,
+      icon: <SiTypescript className="text-2xl md:text-4xl" />,
       color: "blue",
       bg: "#7cb7d1",
       border: "#6faff7",
     },
     {
-      icon: <SiNextdotjs className="text-4xl" />,
+      icon: <SiNextdotjs className="text-2xl md:text-4xl" />,
       color: "black",
       bg: "white",
       border: "gray",
     },
     {
-      icon: <FaNodeJs className="text-4xl" />,
+      icon: <FaNodeJs className="text-2xl md:text-4xl" />,
       color: "#ffffff",
       bg: "#328f28",
       border: "#4ADE80",
     },
     {
-      icon: <SiExpress className="text-4xl" />,
+      icon: <SiExpress className="text-2xl md:text-4xl" />,
       color: "#000000",
       bg: "#FFFF00",
       border: "#9CA3AF",
     },
     {
-      icon: <SiMongodb className="text-4xl" />,
+      icon: <SiMongodb className="text-2xl md:text-4xl" />,
       color: "#ffffff",
       bg: "green",
       border: "#57fa41",
     },
     {
-      icon: <FaHtml5 className="text-4xl" />,
+      icon: <FaHtml5 className="text-2xl md:text-4xl" />,
       color: "orange",
       bg: "#FEF9C3",
       border: "#f0d775",
     },
     {
-      icon: <FaCss3Alt className="text-4xl" />,
+      icon: <FaCss3Alt className="text-2xl md:text-4xl" />,
       color: "#1572B6",
       bg: "#bad5f5",
       border: "#6faff7",
     },
 
     {
-      icon: <SiJavascript className="text-4xl" />,
+      icon: <SiJavascript className="text-2xl md:text-4xl" />,
       color: "#F7DF1E",
       bg: "#f3f5ba",
       border: "#FEF08A",
     },
     {
-      icon: <FaBootstrap className="text-4xl" />,
+      icon: <FaBootstrap className="text-2xl md:text-4xl" />,
       color: "#7952b3",
       bg: "#d5b0f5",
       border: "#b775f0",
     },
 
     {
-      icon: <SiPostman className="text-4xl" />,
+      icon: <SiPostman className="text-2xl md:text-4xl" />,
       color: "#FFEDD5",
       bg: "#ff3503",
       border: "#FFEDD5",
     },
     {
-      icon: <FaPython className="text-4xl" />,
+      icon: <FaPython className="text-2xl md:text-4xl" />,
       color: "#3776AB",
       bg: "#f0db75",
       border: "#75bff0",
     },
     {
-      icon: <FaGithub className="text-4xl" />,
+      icon: <FaGithub className="text-2xl md:text-4xl" />,
       color: "#181717",
       bg: "white",
       border: "gray",
@@ -115,11 +115,11 @@ const Circular = () => {
         {/* Center React icon */}
         <div className="absolute inset-0 flex items-center justify-center">
           <motion.div
-            className="w-24 h-24 bg-gray-800 rounded-full flex items-center justify-center border-4 border-cyan-400 shadow-lg shadow-cyan-500/20"
+            className="w-18 h-18 md:w-24 md:h-24 bg-gray-800 rounded-full flex items-center justify-center border-4 border-cyan-400 shadow-lg shadow-cyan-500/20"
             animate={{ rotate: 360 }}
             transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
           >
-            <FaReact className="text-6xl text-cyan-400" />
+            <FaReact className="text-4xl md:text-6xl text-cyan-400" />
           </motion.div>
         </div>
 
@@ -166,3 +166,4 @@ const Circular = () => {
 };
 
 export default Circular;
+
