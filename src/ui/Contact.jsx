@@ -65,7 +65,7 @@ const Contact = () => {
                   initial="hidden"
                   whileInView="show"
                   viewport={{ once: true }}
-                  onClick={() => window.open("/sumanth_resume.pdf")}
+                  onClick={() => window.open("/sumanth_MERN_Stack.pdf")}
                   className="bg-white text-[#0a192f] px-6 py-3 h-12 rounded-xl flex items-center gap-2 font-semibold shadow hover:scale-105 "
                 >
                   <Download className="w-5 h-5" /> Download Resume
@@ -127,3 +127,4 @@ const Contact = () => {
 };
 
 export default Contact;
+
