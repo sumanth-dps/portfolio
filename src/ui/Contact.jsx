@@ -41,19 +41,18 @@ const Contact = () => {
                 initial="hidden"
                 whileInView="show"
                 viewport={{ once: true }}
-                className="text-lg max-w-3xl flex flex-row items-center  gap-2 "
+                className="text-md md:text-lg max-w-3xl flex flex-row items-center  gap-2 "
               >
                 <span className="text-xl md:text-3xl">
                   <IoIosMail />
-                </span>
-                : dondamurisumanth@gmail.com
+                </span>: dondamurisumanth@gmail.com
               </motion.p>
               <motion.p
                 variants={textVariant(0.5)}
                 initial="hidden"
                 whileInView="show"
                 viewport={{ once: true }}
-                className="text-lg max-w-3xl flex flex-row items-center  gap-2"
+                className="text-md md:text-lg max-w-3xl flex flex-row items-center  gap-2"
               >
                 <span className="text-xl md:text-3xl">
                   <MdLocalPhone />
