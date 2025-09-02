@@ -43,7 +43,7 @@ const Contact = () => {
                 viewport={{ once: true }}
                 className="text-lg max-w-3xl flex flex-row items-center  gap-2 "
               >
-                <span className="text-3xl">
+                <span className="text-xl md:text-3xl">
                   <IoIosMail />
                 </span>
                 : dondamurisumanth@gmail.com
@@ -55,7 +55,7 @@ const Contact = () => {
                 viewport={{ once: true }}
                 className="text-lg max-w-3xl flex flex-row items-center  gap-2"
               >
-                <span className="text-3xl">
+                <span className="text-xl md:text-3xl">
                   <MdLocalPhone />
                 </span>
                 : +91 9848508925
@@ -67,7 +67,7 @@ const Contact = () => {
                   whileInView="show"
                   viewport={{ once: true }}
                   onClick={() => window.open("/sumanth_resume.pdf")}
-                  className="bg-white text-[#0a192f] px-6 py-3 h-12 rounded-xl flex items-center gap-2 font-semibold shadow hover:scale-105 transition"
+                  className="bg-white text-[#0a192f] px-6 py-3 h-12 rounded-xl flex items-center gap-2 font-semibold shadow hover:scale-105 "
                 >
                   <Download className="w-5 h-5" /> Download Resume
                 </motion.button>
@@ -78,7 +78,7 @@ const Contact = () => {
                   whileInView="show"
                   viewport={{ once: true }}
                   onClick={handleCopy}
-                  className="bg-[url(/bg.png)] bg-cover bg-no-repeat border border-gray-700 h-12 [background-position:50%_60%]  text-[#6e9de4] px-6 py-3 rounded-xl flex items-center gap-2 font-semibold shadow hover:scale-105 transition"
+                  className="bg-[url(/bg.png)] bg-cover bg-no-repeat border border-gray-700 h-12 [background-position:50%_60%]  text-[#6e9de4] px-6 py-3 rounded-xl flex items-center gap-2 font-semibold shadow hover:scale-105 "
                 >
                   <Copy className="w-5 h-5" />{" "}
                   {copied ? "Copied!" : "Copy Email"}
@@ -86,26 +86,26 @@ const Contact = () => {
               </div>
               <div className="flex  gap-2 text-3xl mt-5">
                 <motion.a
-                  variants={fadeIn("up", 0.6)}
+                  variants={fadeIn("up", 0.4)}
                   initial="hidden"
                   whileInView="show"
                   viewport={{ once: true }}
                   href="https://github.com/sumanth-dps"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-gray-200 transition"
+                  className="hover:text-gray-200 "
                 >
                   <FaGithub />
                 </motion.a>
                 <motion.a
-                  variants={fadeIn("down", 0.6)}
+                  variants={fadeIn("down", 0.4)}
                   initial="hidden"
                   whileInView="show"
                   viewport={{ once: true }}
                   href="https://linkedin.com/in/sumanth-dondamuri"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-blue-600 transition"
+                  className="hover:text-blue-600 "
                 >
                   <FaLinkedin />
                 </motion.a>
