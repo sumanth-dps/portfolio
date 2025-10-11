@@ -278,20 +278,20 @@ const projects = [
     ],
     link: "https://blog-mern-stack-qrep.vercel.app",
   },
-  // {
-  //   title: "AI Image Generator",
-  //   image: "/bg_img2.png",
-  //   description:
-  //     "A personal blog platform with rich text editor, likes, comments, category filters and JWT and Google authentication.",
-  //   tools: [
-  //     <FaReact style={{ color: "#61DBFB" }} />,
-  //     <FaNodeJs style={{ color: "#68A063" }} />,
-  //     <SiExpress style={{ color: "#F7DF1E" }} />,
-  //     <SiMongodb style={{ color: "#4DB33D" }} />,
-  //     <SiTailwindcss style={{ color: "#38BDF8" }} />,
-  //   ],
-  //   link: "https://blog-mern-stack-qrep.vercel.app",
-  // },
+  {
+    title: "AI Image Generator",
+    image: "/bg_img5.png",
+    description:
+      "An AI-powered image regenerator built with the MERN stack, integrating ClipDrop API for image enhancement and Razorpay for secure credit-based payments.",
+    tools: [
+      <FaReact style={{ color: "#61DBFB" }} />,
+      <FaNodeJs style={{ color: "#68A063" }} />,
+      <SiExpress style={{ color: "#F7DF1E" }} />,
+      <SiMongodb style={{ color: "#4DB33D" }} />,
+      <SiTailwindcss style={{ color: "#38BDF8" }} />,
+    ],
+    link: "https://ai-image-generation-frontend-eta.vercel.app",
+  },
   
   {
     title: "Weather Now",
