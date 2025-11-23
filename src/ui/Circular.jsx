@@ -70,10 +70,9 @@ const Circular = () => {
     },
 
     {
-      icon: <SiJavascript className="text-2xl md:text-4xl" />,
-      color: "#F7DF1E",
-      bg: "#f3f5ba",
-      border: "#FEF08A",
+      icon: <FaReact className="text-2xl md:text-4xl" />,
+      color: "#26C6DA",
+      border: "#26C6DA",
     },
     {
       icon: <FaBootstrap className="text-2xl md:text-4xl" />,
@@ -115,11 +114,11 @@ const Circular = () => {
         {/* Center React icon */}
         <div className="absolute inset-0 flex items-center justify-center">
           <motion.div
-            className="w-18 h-18 md:w-24 md:h-24 bg-gray-800 rounded-full flex items-center justify-center border-4 border-cyan-400 shadow-lg shadow-cyan-500/20"
+            className="w-18 h-18 md:w-24 md:h-24  rounded-full flex items-center justify-center border-4 bg-[#f4f5e0] border-[#FEF08A] shadow-lg shadow-[#FEF08A]/20"
             animate={{ rotate: 360 }}
             transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
           >
-            <FaReact className="text-4xl md:text-6xl text-cyan-400" />
+            <SiJavascript className="text-4xl md:text-6xl text-[#F7DF1E] p-1 " />
           </motion.div>
         </div>
 

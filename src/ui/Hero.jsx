@@ -5,7 +5,7 @@ import { fadeIn, textVariant } from "../utils/data";
 const Hero = () => {
   return (
     <section id="home" className="mt-20 pb-20">
-      <div className="flex flex-col md:flex-row text-center justify-between ">
+      <div className="grid grid-col md:grid-cols-2 ">
         <div className="flex flex-col gap-5 justify-center">
           <motion.h1
             variants={textVariant(0.3)}
@@ -17,15 +17,6 @@ const Hero = () => {
             Hi, I'm Sumanth{" "}
             <p className="text-violet-300">MERN Stack Developer</p>
           </motion.h1>
-          {/* <motion.p
-            variants={textVariant(0.4)}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true }}
-            className="text-xl sm:text-2xl text-violet-300"
-          >
-            MERN Stack Developer
-          </motion.p> */}
         </div>
         <motion.img
           variants={fadeIn("left", 0.6)}
