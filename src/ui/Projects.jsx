@@ -78,7 +78,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="border border-gray-700 rounded-2xl p-6 sm:p-10 space-y-12 shadow-md"
+      className="xl:border xl:border-gray-600 rounded-xl xl:p-6 space-y-12 shadow-md"
     >
       <h2 className="text-3xl font-bold text-center mb-10">Projects</h2>
 

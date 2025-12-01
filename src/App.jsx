@@ -10,7 +10,7 @@ import Hero from "./ui/Hero";
 const App = () => {
   return (
     <div>
-      <div className=" bg-gradient-to-br bg-[#000319] from-gray-900  text-white min-h-screen px-4 sm:px-8 md:px-16 py-10 space-y-20">
+      <div className=" bg-gradient-to-br bg-[#000319] from-gray-900  text-white min-h-screen px-6 md:px-10 xl:px-16 py-10 space-y-20">
         <Navbar />
         <Hero />
         <section id="about" className="rounded-2xl space-y-12">
