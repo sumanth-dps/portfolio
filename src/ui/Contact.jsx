@@ -117,7 +117,7 @@ const Contact = () => {
               viewport={{ once: true }}
               src="/Contact.png"
               alt=""
-              className="hidden lg:block w-xs"
+              className="hidden md:block w-xs"
             />
           </div>
         </div>
