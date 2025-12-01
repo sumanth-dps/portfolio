@@ -4,15 +4,15 @@ import { textPath } from "framer-motion/m";
 import { fadeIn, textVariant } from "../utils/data";
 const Hero = () => {
   return (
-    <section id="home" className="mt-20 pb-20">
-      <div className="grid grid-col md:grid-cols-2 ">
+    <section id="home" className="mt-20 pb-20 flex justify-center">
+      <div className="w-full xl:w-3/4 grid grid-cols-1 md:grid-cols-2">
         <div className="flex flex-col gap-5 justify-center">
           <motion.h1
             variants={textVariant(0.3)}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="text-5xl sm:text-6xl font-bold"
+            className="text-5xl  font-bold"
           >
             Hi, I'm Sumanth{" "}
             <p className="text-violet-300">MERN Stack Developer</p>
@@ -25,7 +25,7 @@ const Hero = () => {
           viewport={{ once: true }}
           src="/Hero2.png"
           alt=""
-          className="w-md xl:w-lg"
+          className="w-full"
         />
       </div>
     </section>

@@ -32,12 +32,12 @@ const Circular = () => {
       bg: "#7cb7d1",
       border: "#6faff7",
     },
-    {
-      icon: <SiNextdotjs className="text-2xl md:text-4xl" />,
-      color: "black",
-      bg: "white",
-      border: "gray",
-    },
+    // {
+    //   icon: <SiNextdotjs className="text-2xl md:text-4xl" />,
+    //   color: "black",
+    //   bg: "white",
+    //   border: "gray",
+    // },
     {
       icon: <FaNodeJs className="text-2xl md:text-4xl" />,
       color: "#ffffff",
