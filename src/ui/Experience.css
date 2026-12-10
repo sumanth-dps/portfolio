@@ -1,0 +1,143 @@
+.career-timeline {
+  --road-gap: clamp(18px, 2.8vw, 38px);
+  max-width: 900px;
+  margin-inline: auto;
+  color: #f6efff;
+}
+
+.career-timeline h2 {
+  margin-bottom: clamp(20px, 3vw, 38px);
+  text-align: center;
+  font: 600 clamp(1.4rem, 2.7vw, 2rem)/1.2 Poppins, system-ui, sans-serif;
+}
+
+.career-track {
+  --road-axis: 0%;
+  position: relative;
+}
+
+.career-road {
+  position: relative;
+  display: grid;
+  gap: clamp(24px, 3.5vw, 46px);
+  padding-block: 4px 24px;
+}
+
+.career-road::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 var(--road-axis);
+  width: 1px;
+  background: linear-gradient(#7c54ad80, #7651a287 83%, transparent);
+}
+
+.career-milestone {
+  position: relative;
+  padding-left: 22px;
+}
+
+.career-milestone::before {
+  content: '';
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 11px;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #e1c4ff;
+  box-shadow: 0 0 14px 3px #b782ff77;
+}
+
+.career-year {
+  display: block;
+  margin-bottom: 10px;
+  color: #bba3df;
+  font: italic 400 clamp(2rem, 6vw, 6rem)/.9 Georgia, 'Times New Roman', serif;
+  letter-spacing: -.055em;
+}
+
+.career-story {
+  min-width: 0;
+  padding-top: 12px;
+  border-top: 1px solid #aa88db55;
+}
+
+.career-date {
+  color: #d9b7ff;
+  font: .73rem/1.55 ui-monospace, monospace;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.career-story h3 {
+  margin-block: 7px 8px;
+  font: 400 clamp(1.5rem, 2.75vw, 2.35rem)/1.06 Georgia, 'Times New Roman', serif;
+  text-wrap: balance;
+}
+
+.career-organization,
+.career-description,
+.career-details {
+  color: #d7cde5;
+  font-size: clamp(.875rem, 1.2vw, .98rem);
+  line-height: 1.6;
+}
+
+.career-organization { color: #e3cdfa; }
+.career-description { margin-top: 10px; }
+.career-details { margin-top: 12px; }
+.career-details summary { color: #dfbdff; cursor: pointer; }
+.career-details summary:hover { text-decoration: underline; }
+
+.career-details ul {
+  list-style: disc inside;
+  margin-top: 10px;
+}
+
+.career-details li + li { margin-top: 6px; }
+
+@media (min-width: 760px) {
+  .career-track { --road-axis: 50%; }
+
+  .career-milestone {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    column-gap: calc(var(--road-gap) * 2);
+    padding-left: 0;
+    min-height: 150px;
+  }
+
+  .career-milestone::before { top: 50%; left: 50%; }
+  .career-year { margin-bottom: 0; text-align: right; }
+  .career-milestone:nth-child(even) .career-year { grid-area: 1 / 2; text-align: left; }
+  .career-milestone:nth-child(even) .career-story { grid-area: 1 / 1; text-align: right; }
+}
+
+.career-road-illumination {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto 0 var(--road-axis);
+  width: 1px;
+  pointer-events: none;
+}
+
+.career-road-trail {
+  position: absolute;
+  inset: 0;
+  transform-origin: top;
+  background: linear-gradient(#8c58d2, #d4a5ff);
+  box-shadow: 0 0 10px 1px #a971f28c;
+}
+
+.career-road-light {
+  position: absolute;
+  left: 50%;
+  width: 7px;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: #f8eaff;
+  box-shadow: 0 0 7px 2px #ead0ff, 0 0 22px 6px #b276ff91;
+}

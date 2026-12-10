@@ -1,0 +1,22 @@
+@import "tailwindcss";
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  #root,
+  #root :where(*) {
+    cursor: url('/violet-cursor.svg') 18 18, auto;
+  }
+
+  #root :where(a, button, summary, [role='button']) {
+    cursor: url('/violet-cursor.svg') 18 18, pointer;
+  }
+
+  #root :where(input, textarea, [contenteditable='true']) { cursor: text; }
+}

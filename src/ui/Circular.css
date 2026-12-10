@@ -1,0 +1,196 @@
+.skills-section {
+  max-width: 1120px;
+  margin-inline: auto;
+}
+
+.skills-section h2 {
+  margin-bottom: 14px;
+  text-align: center;
+  font: 600 clamp(1.7rem, 3vw, 2.5rem)/1.2 Poppins, system-ui, sans-serif;
+}
+
+.skills-globe {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 490px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.skills-globe[data-dragging="true"] { cursor: grabbing; }
+
+.skills-globe-grid {
+  position: absolute;
+  inset: 7%;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a882de8a;
+  border-radius: 50%;
+  background: radial-gradient(circle at 46% 42%, #65429c4a, #311d4d42 57%, #100a1980 86%);
+  box-shadow: inset 0 0 28px #a06cff2a, 0 0 42px #8957da29;
+  pointer-events: none;
+  transform: rotate(-13deg);
+}
+
+.skills-globe-grid i {
+  position: absolute;
+  border: 1px solid #bd99f445;
+  border-radius: 50%;
+}
+
+.skills-globe-grid i:nth-child(1) { inset: 0 24%; }
+.skills-globe-grid i:nth-child(2) { inset: 0 11%; }
+.skills-globe-grid i:nth-child(3) { inset: 20% 3%; }
+.skills-globe-grid i:nth-child(4) { inset: 37% 0; }
+.skills-globe-grid i:nth-child(5) { inset: 9% 15%; transform: rotate(55deg); }
+
+.skills-globe-points {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.skills-globe-points li {
+  position: absolute;
+  translate: -50% -50%;
+}
+
+.skills-globe-points li:focus-within,
+.skills-globe-points li:hover { z-index: 101 !important; }
+
+.skills-globe-badge {
+  display: grid;
+  place-items: center;
+  width: clamp(28px, 5.5vw, 47px);
+  aspect-ratio: 1;
+  border: 1px solid #b78be696;
+  border-radius: 50%;
+  background: radial-gradient(circle at 33% 20%, #564077, #1d142b 82%);
+  box-shadow: 0 0 15px #a46dff39;
+  color: var(--skill-color, #ead7ff);
+  cursor: pointer;
+  pointer-events: auto;
+  opacity: var(--skill-opacity);
+  transform: scale(var(--skill-scale));
+}
+
+.skills-globe-badge svg { width: 52%; height: auto; pointer-events: none; }
+
+.skills-globe-badge:hover,
+.skills-globe-badge:focus-visible,
+.skills-globe-badge[aria-pressed="true"] {
+  border-color: #e7ccff;
+  opacity: 1;
+  box-shadow: 0 0 19px #d29bff8c;
+}
+
+.skills-globe-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  min-height: 36px;
+  margin: 2px auto 0;
+  color: #d9c5ee;
+  font-size: .85rem;
+}
+
+.skills-globe-hint { text-align: center; }
+
+.skills-orbit-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid #7955a8;
+  border-radius: 8px;
+  background: #281b40;
+  color: #f2e6ff;
+  cursor: pointer;
+}
+
+.skills-orbit-toggle:hover { background: #3b285b; }
+
+.skills-globe-layout {
+  display: grid;
+  align-items: center;
+  position: relative;
+  margin-inline: auto;
+}
+
+.skills-globe-main,
+.skills-detail-slot {
+  min-width: 0;
+}
+
+.skills-detail-card {
+  position: relative;
+  width: min(100%, 320px);
+  margin: 16px auto 0;
+  padding: 22px 42px 22px 22px;
+  border: 1px solid #8058b3;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at 0 0, #412659, transparent 85%), #181024;
+  color: #f5ecff;
+  box-shadow: 0 10px 32px #08050d70;
+  animation: skills-detail-enter .42s cubic-bezier(.2,.75,.2,1) both;
+}
+
+.skills-detail-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  aspect-ratio: 1;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: #241636;
+  color: #e5cbff;
+}
+
+.skills-detail-icon svg { width: 21px; height: 21px; }
+.skills-detail-card h3 { font-size: 1.15rem; font-weight: 650; line-height: 1.3; }
+.skills-detail-card p { margin-top: 7px; color: #dfcfee; font-size: .9rem; line-height: 1.5; }
+
+.skills-detail-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 31px;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  color: #e4cef9;
+  cursor: pointer;
+}
+
+.skills-detail-close:hover { background: #5b3877; }
+
+@keyframes skills-detail-enter {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@media (min-width: 1080px) {
+  .skills-detail-slot {
+    position: absolute;
+    top: 50%;
+    left: calc(50% + 255px);
+    right: 0;
+    transform: translateY(-50%);
+  }
+
+  .skills-detail-card {
+    width: min(100%, 290px);
+    margin: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-detail-card { animation: none; }
+}
