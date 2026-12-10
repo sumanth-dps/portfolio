@@ -51,7 +51,7 @@ export default function Contact() {
             <a href="tel:+919848508925"><Phone size={16} aria-hidden="true"/>+91 98485 08925</a>
           </div>
           <a className="contact-resume" href="/sumanth_resume.pdf" download>
-            Download résumé <Download size={17} aria-hidden="true"/>
+            Download resume <Download size={17} aria-hidden="true"/>
           </a>
           <ul className="contact-socials" aria-label="Social profiles">
             <li><a href="https://github.com/sumanth-dps" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} aria-hidden="true"/></a></li>
